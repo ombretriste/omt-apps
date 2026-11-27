@@ -1,5 +1,5 @@
 // Cambia la versión al modificar archivos para que los móviles descarguen la nueva versión
-const CACHE = 'omtapps-v117';
+const CACHE = 'omtapps-v118';
 const ASSETS = [
   './',
   'index.html',
@@ -16,6 +16,7 @@ const ASSETS = [
   'icons/apps/underctrl.svg',
   'icons/apps/payctrl.svg',
   'icons/apps/marketctrl.svg',
+  'icons/apps/wattctrl.svg',
   'icons/apps/docctrl.svg',
   'icons/apps/taskctrl.svg',
   'icons/apps/upto40.svg',

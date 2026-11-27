@@ -2,7 +2,7 @@
 // url vacía = se muestra como «Próximamente».
 // Cada sección es un bloque deslizable; c1/c2 tiñen su fondo
 const SECTIONS = [
-  { id: 'finanzas', title: 'Finanzas', text: 'Tu dinero, tus nóminas y tus inversiones, al detalle.', c1: '#7c8cff', c2: '#34d399' },
+  { id: 'finanzas', title: 'Finanzas', text: 'Tu dinero, tus nóminas, tus inversiones y tu factura de la luz, al detalle.', c1: '#7c8cff', c2: '#34d399' },
   { id: 'dia', title: 'Día a día', text: 'Tus documentos, tus tareas, tus chats y tus videollamadas, bajo control.', c1: '#fbbf24', c2: '#a3e635' },
   { id: 'trabajo', title: 'Trabajo', text: 'Tus días en remoto, lo que te cuesta la huelga, tus textos, tus hojas de cálculo, tus PDF y tu nube.', c1: '#5aa9ff', c2: '#fb923c' },
   { id: 'ocio', title: 'Ocio', text: 'Viajes y sorteos: para disfrutar del tiempo libre.', c1: '#fb7185', c2: '#b57cff' },
@@ -65,6 +65,25 @@ const APPS = [
     ],
     tags: ['UnderCTRL', 'Bolsa'],
     url: 'https://market-app-tau-neon.vercel.app/',
+  },
+  {
+    id: 'wattctrl',
+    section: 'finanzas',
+    name: 'Watt<b>CTRL</b>',
+    plain: 'WattCTRL',
+    version: '0.2.0',
+    color: '#facc15',
+    grad: 'linear-gradient(135deg, #ca8a04, #facc15 55%, #fef08a)',
+    tagline: 'Tu factura de la luz, al detalle.',
+    description: 'Guarda tus facturas de la luz con su PDF: se leen solas, ordenan sus datos y analizan tu consumo, el precio que pagas por cada kWh y si te compensa otra oferta. Lee las facturas de Curenergía (PVPC) y de otras comercializadoras.',
+    features: [
+      'Lectura automática de facturas en PDF',
+      'Consumo por meses y por periodos (punta, llano y valle)',
+      'Precio medio por kWh y a qué se va el dinero',
+      'Comparador de ofertas con tu consumo real',
+    ],
+    tags: ['Nube', 'PDF'],
+    url: 'https://facturas-luz.vercel.app/',
   },
   {
     id: 'docctrl',
