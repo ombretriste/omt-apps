@@ -71,7 +71,7 @@ const APPS = [
     section: 'finanzas',
     name: 'Watt<b>CTRL</b>',
     plain: 'WattCTRL',
-    version: '0.4.0',
+    version: '0.5.0',
     color: '#facc15',
     grad: 'linear-gradient(135deg, #ca8a04, #facc15 55%, #fef08a)',
     tagline: 'Tu factura de la luz, al detalle.',
