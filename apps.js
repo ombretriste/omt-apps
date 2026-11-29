@@ -129,7 +129,7 @@ const APPS = [
     section: 'dia',
     name: 'Chat<b>CTRL</b>',
     plain: 'ChatCTRL',
-    version: '0.19.1',
+    version: '0.20.0',
     color: '#a3e635',
     grad: 'linear-gradient(135deg, #ecfccb, #a3e635 55%, #65a30d)',
     tagline: 'Chats privados con tus amigos, sin cuentas.',
