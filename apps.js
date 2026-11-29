@@ -33,9 +33,9 @@ const APPS = [
     section: 'finanzas',
     name: 'Pay<b>CTRL</b>',
     plain: 'PayCTRL',
-    version: '1.12.0',
+    version: '2.0.0',
     color: '#34d399',
-    grad: 'linear-gradient(135deg, #22d3ee, #34d399 55%, #bef264)',
+    grad: 'linear-gradient(135deg, #0891b2, #10b981 55%, #65a30d)',
     tagline: 'Todas tus nóminas, leídas solas.',
     description: 'Guarda tus nóminas con su PDF y entiende cada línea: bruto, retenciones, Seguridad Social y neto. Sube los PDF y se leen automáticamente; también el certificado de retenciones y la declaración de la Renta.',
     features: [
