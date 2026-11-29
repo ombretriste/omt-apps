@@ -71,9 +71,9 @@ const APPS = [
     section: 'finanzas',
     name: 'Watt<b>CTRL</b>',
     plain: 'WattCTRL',
-    version: '0.5.0',
+    version: '0.6.0',
     color: '#facc15',
-    grad: 'linear-gradient(135deg, #ca8a04, #facc15 55%, #fef08a)',
+    grad: 'linear-gradient(135deg, #d97706, #f59e0b 55%, #eab308)',
     tagline: 'Tu factura de la luz, al detalle.',
     description: 'Guarda tus facturas de la luz con su PDF: se leen solas, ordenan sus datos y analizan tu consumo, el precio que pagas por cada kWh y si te compensa otra oferta. Lee las facturas de Curenergía (PVPC) y de otras comercializadoras.',
     features: [
