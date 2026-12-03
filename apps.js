@@ -266,7 +266,7 @@ const APPS = [
     section: 'trabajo',
     name: 'Split<b>CTRL</b>',
     plain: 'SplitCTRL',
-    version: '0.1.0',
+    version: '0.2.0',
     color: '#f87171',
     grad: 'linear-gradient(135deg, #fecaca, #f87171 55%, #b91c1c)',
     tagline: 'Divide tus PDF en un momento.',
