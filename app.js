@@ -1,7 +1,7 @@
 /* =====================================================================
    OmT Apps — portal con todas las apps de OmT Finance (datos en apps.js)
    ===================================================================== */
-const APP_VERSION = '0.13.27';
+const APP_VERSION = '0.14.0';
 // Uso de la app en Vercel Analytics: es una sola página, así que cada función se cuenta como una
 // página virtual. Solo se envía el nombre de la función, nunca datos de la app.
 const track = (path) => { try { window.va?.('pageview', { path }); } catch (_) { /* sin analítica */ } };
@@ -25,25 +25,33 @@ const ICONS = {
 const icon = (name, size = 22) =>
   `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
 
-// Logo de OmT Apps: anillo fino, anillo discontinuo, arco y cuadrícula de apps de líneas finas
+// Logo de OmT Apps, como el resto de apps desde UnderCTRL 2.0: una cuadrícula de apps blanca (tres
+// cuadrados y un círculo relleno) sobre un cuadrado redondeado con degradado aurora (cian, violeta, rosa).
+// En la intro lo recorre un brillo (.lg-shine). Cada logo lleva sus propios id (puede haber varios).
 let logoCount = 0;
 function logoSVG(size) {
-  const id = `oa-g${logoCount++}`;
+  const n = logoCount++;
   return `
     <svg class="logo-mark" viewBox="0 0 120 120" width="${size}" height="${size}" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <defs>
-        <linearGradient id="${id}" x1="0" y1="1" x2="1" y2="0">
-          <stop offset="0" stop-color="#818cf8"/><stop offset=".5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#a5f3fc"/>
+        <linearGradient id="oa-bg${n}" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#0e7490"/><stop offset=".55" stop-color="#6d28d9"/><stop offset="1" stop-color="#db2777"/>
         </linearGradient>
+        <linearGradient id="oa-gl${n}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="oa-sh${n}" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="oa-cl${n}"><rect width="120" height="120" rx="26.9"/></clipPath>
       </defs>
-      <circle cx="60" cy="60" r="52" stroke="url(#${id})" stroke-width="1.2" opacity=".55"/>
-      <circle cx="60" cy="60" r="42" stroke="url(#${id})" stroke-width=".8" stroke-dasharray="2 5" opacity=".6"/>
-      <path d="M60 8 A52 52 0 0 1 112 60" stroke="url(#${id})" stroke-width="3"/>
-      <circle cx="112" cy="60" r="3" fill="#a5f3fc" stroke="none"/>
-      <rect x="41" y="41" width="16" height="16" rx="4.5" stroke="url(#${id})" stroke-width="1.8"/>
-      <circle cx="71" cy="49" r="8" stroke="url(#${id})" stroke-width="1.8"/>
-      <rect x="41" y="63" width="16" height="16" rx="4.5" stroke="url(#${id})" stroke-width="1.8"/>
-      <rect x="63" y="63" width="16" height="16" rx="4.5" stroke="url(#${id})" stroke-width="1.8"/>
+      <g class="lg-tile">
+        <rect width="120" height="120" rx="26.9" fill="url(#oa-bg${n})"/>
+        <rect width="120" height="120" rx="26.9" fill="url(#oa-gl${n})"/>
+      </g>
+      <g clip-path="url(#oa-cl${n})"><rect class="lg-shine" x="-50" y="-10" width="34" height="140" fill="url(#oa-sh${n})"/></g>
+      <path class="lg-doc" pathLength="1" d="M34 26h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8h-12a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8zM34 66h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8h-12a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8zM74 66h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8h-12a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8z" stroke="#fff" stroke-width="6.5"/>
+      <circle class="lg-dot" cx="80" cy="40" r="14" fill="#fff"/>
     </svg>`;
 }
 document.querySelectorAll('[data-logo]').forEach((el) => { el.innerHTML = logoSVG(Number(el.dataset.logo)); });
@@ -571,7 +579,7 @@ function openInfoSheet() {
         <li><span class="iv-logo">${logoSVG(30)}</span><span class="iv-name">Esta web</span><span class="iv-ver">${APP_VERSION}</span></li>
       </ul>
       <p class="opt-label">Privacidad</p>
-      <p class="small muted">Cada app guarda tus datos en tu dispositivo. La sincronización en la nube es opcional y solo se activa si creas una cuenta dentro de la app. Esta web y las apps no usan cookies. Cuentan de forma anónima las visitas y qué funciones se abren (Vercel Analytics), sin enviar nunca tus datos. En tu navegador solo se recuerda el modo y el fondo que elijas.</p>
+      <p class="small muted">Cada app guarda tus datos en tu dispositivo. La sincronización en la nube es opcional y solo se activa si creas una cuenta dentro de la app. Esta web y las apps no usan cookies. Cuentan de forma anónima las visitas y qué funciones se abren (Vercel Analytics), sin enviar nunca tus datos. En tu navegador solo se recuerda el modo, el estilo y el fondo que elijas.</p>
       <p class="opt-label">Instalar OmT Apps</p>
       <p class="small muted">${install}</p>
       <div class="body-actions"><button class="done-btn" type="button">Cerrar</button></div>
@@ -622,14 +630,16 @@ const WALLS = {
   menta: { name: 'Menta', c: ['52 211 153', '134 239 172', '45 212 191', '22 163 74'] },
 };
 const lightQuery = matchMedia('(prefers-color-scheme: light)');
-let display = { theme: 'auto', wall: 'aurora', ...load(DISPLAY_KEY, {}) };
+let display = { theme: 'auto', wall: 'aurora', ui: 'apple', ...load(DISPLAY_KEY, {}) };
 if (!WALLS[display.wall]) display.wall = 'aurora';
 
 function applyDisplay() {
   const light = display.theme === 'light' || (display.theme === 'auto' && lightQuery.matches);
   document.documentElement.dataset.theme = light ? 'light' : 'dark';
   document.documentElement.dataset.wall = display.wall;
-  document.querySelector('meta[name="theme-color"]').setAttribute('content', light ? '#f2f1fb' : '#0a0a12');
+  const apple = display.ui !== 'omt'; // estilo Apple por defecto, como las apps; OmT es el de siempre
+  document.documentElement.dataset.ui = apple ? 'apple' : 'omt';
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', apple ? (light ? '#f2f2f7' : '#000000') : light ? '#f2f1fb' : '#0a0a12');
 }
 lightQuery.addEventListener('change', () => { if (display.theme === 'auto') applyDisplay(); });
 
@@ -660,15 +670,27 @@ function openDisplaySheet() {
             `<button type="button" data-theme-opt="${v}" class="${display.theme === v ? 'on' : ''}" aria-pressed="${display.theme === v}">${l}</button>`).join('')}
         </div>
         <p class="muted small">${display.theme === 'auto' ? 'Sigue el modo claro u oscuro del sistema.' : '&nbsp;'}</p>
-        <p class="opt-label">Fondo</p>
+        <p class="opt-label">Estilo</p>
+        <div class="seg" role="group" aria-label="Estilo">
+          ${[['apple', 'Apple'], ['omt', 'OmT']].map(([v, l]) =>
+            `<button type="button" data-ui-opt="${v}" class="${(display.ui === 'omt' ? 'omt' : 'apple') === v ? 'on' : ''}" aria-pressed="${(display.ui === 'omt' ? 'omt' : 'apple') === v}">${l}</button>`).join('')}
+        </div>
+        <p class="muted small">${display.ui === 'omt' ? 'El estilo de siempre, con fondos de color.' : 'Como las apps de Apple: fondo liso, tarjetas limpias y colores del sistema.'}</p>
+        ${display.ui === 'omt' ? `<p class="opt-label">Fondo</p>
         <div class="walls">
           ${Object.entries(WALLS).map(([k, w]) =>
             `<button type="button" class="wall ${display.wall === k ? 'on' : ''}" data-wall-opt="${k}" style="background:${wallPreview(k)}" aria-pressed="${display.wall === k}">${w.name}</button>`).join('')}
-        </div>
+        </div>` : ''}
         <div class="body-actions"><button class="done-btn" type="button">Listo</button></div>
       </div>`;
     back.querySelectorAll('[data-theme-opt]').forEach((b) => b.addEventListener('click', () => {
       display.theme = b.dataset.themeOpt;
+      save(DISPLAY_KEY, display);
+      applyDisplay();
+      draw();
+    }));
+    back.querySelectorAll('[data-ui-opt]').forEach((b) => b.addEventListener('click', () => {
+      display.ui = b.dataset.uiOpt;
       save(DISPLAY_KEY, display);
       applyDisplay();
       draw();

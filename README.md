@@ -2,9 +2,15 @@
 
 *by OmT Finance*
 
-Versión **0.13.27** (no se muestra en la web: está en menú ⋯ → Información). Las correcciones y ajustes suben el último número (0.1.1); las novedades, el del medio (0.2.0).
+Versión **0.14.0** (no se muestra en la web: está en menú ⋯ → Información). Las correcciones y ajustes suben el último número (0.1.1); las novedades, el del medio (0.2.0).
 
 Web pública (PWA estática) que presenta todas las apps de OmT Finance y da acceso a cada una: UnderCTRL, PayCTRL, MarketCTRL, WattCTRL, DocCTRL, TaskCTRL, ChatCTRL, MeetCTRL, Up to 40%, StrikeCTRL, TextCTRL, SheetCTRL, SplitCTRL, CloudCTRL, TripCTRL y RandomIt.
+
+## Estilo (desde la 0.14.0, como las apps desde UnderCTRL 2.0)
+
+- **Estilo Apple por defecto**: fondo liso negro o gris claro, bloques como tarjetas limpias sin luces de color, títulos en negrita con el degradado de cada sección, pestañas como el control segmentado de iOS, barras de material translúcido y colores del sistema (azul). Va en `html[data-ui="apple"]`, bloque al final de `styles.css`. El **estilo OmT** de siempre (fondos de color) queda como opción en ⋯ → Opciones de visualización (`display.ui`, también en `boot.js` antes de pintar).
+- **Icono nuevo**: una cuadrícula de apps blanca (tres cuadrados y un círculo relleno) sobre un cuadrado con degradado aurora (cian, violeta y rosa) (`logoSVG`, `icons/icon.svg`; PNG con `qlmanage -t -s 512` + `sips`, el maskable con el dibujo al 80 %). En la intro lo recorre un brillo.
+- Fondos OmT algo más vivos (`--wall-a`).
 
 ## Funcionamiento
 
