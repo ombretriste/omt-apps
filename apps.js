@@ -304,7 +304,7 @@ const APPS = [
     section: 'ocio',
     name: 'Random<b>It</b>',
     plain: 'RandomIt',
-    version: '2.0.0',
+    version: '2.0.1',
     color: '#bf5af2',
     grad: 'linear-gradient(135deg, #e48cff, #bf5af2 55%, #6e5cf6)',
     tagline: 'Combinaciones al azar para tus sorteos.',
