@@ -322,7 +322,7 @@ const APPS = [
     section: 'ocio',
     name: 'Bing<b>APP</b>',
     plain: 'BingAPP',
-    version: '0.3.2',
+    version: '0.3.4',
     color: '#ff5e62',
     grad: 'linear-gradient(135deg, #ff9966, #ff5e62 55%, #b4232f)',
     tagline: 'Los planes de tu cuadrilla, en un solo sitio.',
