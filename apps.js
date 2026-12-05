@@ -5,7 +5,7 @@ const SECTIONS = [
   { id: 'finanzas', title: 'Finanzas', text: 'Tu dinero, tus nóminas, tus inversiones y tu factura de la luz, al detalle.', c1: '#7c8cff', c2: '#34d399' },
   { id: 'dia', title: 'Día a día', text: 'Tus documentos, tus tareas, tus chats y tus videollamadas, bajo control.', c1: '#fbbf24', c2: '#a3e635' },
   { id: 'trabajo', title: 'Trabajo', text: 'Tus días en remoto, lo que te cuesta la huelga, tus textos, tus hojas de cálculo, tus PDF y tu nube.', c1: '#5aa9ff', c2: '#fb923c' },
-  { id: 'ocio', title: 'Ocio', text: 'Viajes y sorteos: para disfrutar del tiempo libre.', c1: '#fb7185', c2: '#b57cff' },
+  { id: 'ocio', title: 'Ocio', text: 'Viajes, sorteos y planes con amigos: para disfrutar del tiempo libre.', c1: '#fb7185', c2: '#b57cff' },
 ];
 
 const APPS = [
@@ -316,5 +316,24 @@ const APPS = [
     ],
     tags: ['Avisos'],
     url: 'https://randomit-seven.vercel.app/',
+  },
+  {
+    id: 'bingapp',
+    section: 'ocio',
+    name: 'Bing<b>APP</b>',
+    plain: 'BingAPP',
+    version: '0.2.0',
+    color: '#ff5e62',
+    grad: 'linear-gradient(135deg, #ff9966, #ff5e62 55%, #b4232f)',
+    tagline: 'Los planes de tu cuadrilla, en un solo sitio.',
+    description: 'Organiza los planes con tus amigos: fecha, sitio y entradas de cada plan, propuestas para votar la fecha, chat general y por plan, y el bote de gastos con quién debe a quién. Todo cifrado con la contraseña de la cuadrilla.',
+    features: [
+      'Planes con fecha, lugar, entradas y asistencia',
+      'Propuestas para votar la fecha, tipo Doodle',
+      'Chat general y un hilo por plan',
+      'Bote de gastos: quién debe a quién',
+    ],
+    tags: ['Nube', 'Cifrado'],
+    url: 'https://bingueros-app.vercel.app/',
   },
 ];

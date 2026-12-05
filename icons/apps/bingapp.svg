@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- BingAPP: una entrada con la cuadrilla (tres amigos) en línea blanca sobre degradado coral. Mismas coordenadas en logo.js -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b4232f"/><stop offset=".55" stop-color="#ff5e62"/><stop offset="1" stop-color="#ff9966"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26.9" fill="url(#bg)"/>
+  <rect width="120" height="120" rx="26.9" fill="url(#gl)"/>
+  <g transform="translate(7 7) scale(.88) rotate(-12 60 60)">
+    <path d="M25 33H95a7 7 0 0 1 7 7v12a8 8 0 0 0 0 16v12a7 7 0 0 1-7 7H25a7 7 0 0 1-7-7V68a8 8 0 0 0 0-16V40a7 7 0 0 1 7-7z" stroke="#fff" stroke-width="5.5"/>
+    <path d="M38 41v38" stroke="#fff" stroke-width="3.5" stroke-dasharray="4 6" opacity=".9"/>
+    <g stroke="#fff" stroke-width="5">
+      <circle cx="52" cy="56" r="4.8"/><path d="M44 76a9 9 0 0 1 8.5-9"/>
+      <circle cx="88" cy="56" r="4.8"/><path d="M96 76a9 9 0 0 0-8.5-9"/>
+      <circle cx="70" cy="51" r="7"/><path d="M57 77a13 13 0 0 1 26 0"/>
+    </g>
+  </g>
+</svg>
