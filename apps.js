@@ -286,7 +286,7 @@ const APPS = [
     section: 'ocio',
     name: 'Trip<b>CTRL</b>',
     plain: 'TripCTRL',
-    version: '0.6.0',
+    version: '0.6.1',
     color: '#fb7185',
     grad: 'linear-gradient(135deg, #fecdd3, #fb7185 55%, #e11d48)',
     tagline: 'Tus viajes, organizados de principio a fin.',
