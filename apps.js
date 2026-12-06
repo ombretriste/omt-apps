@@ -170,7 +170,7 @@ const APPS = [
     section: 'trabajo',
     name: 'Up to <b>40%</b>',
     plain: 'Up to 40%',
-    version: '2.1.0',
+    version: '2.2.0',
     color: '#5aa9ff',
     grad: 'linear-gradient(135deg, #a5dcff, #5aa9ff 55%, #3b7bff)',
     tagline: 'Tus días de teletrabajo, bajo control.',
@@ -178,7 +178,8 @@ const APPS = [
     features: [
       'Días disponibles del trimestre de un vistazo',
       'Festivos nacionales de España incluidos',
-      'Vacaciones, medios días, médico y bajas',
+      'Calendario de planta (Getafe) con días libres y nóminas',
+      'Avisos del cobro y si te pasas del 40 %',
       'Sincronización entre dispositivos',
     ],
     tags: ['Sin conexión', 'Nube'],
