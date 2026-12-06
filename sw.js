@@ -1,5 +1,5 @@
 // Cambia la versión al modificar archivos para que los móviles descarguen la nueva versión
-const CACHE = 'omtapps-v159';
+const CACHE = 'omtapps-v160';
 const ASSETS = [
   './',
   'index.html',
