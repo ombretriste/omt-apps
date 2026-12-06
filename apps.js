@@ -90,7 +90,7 @@ const APPS = [
     section: 'dia',
     name: 'Doc<b>CTRL</b>',
     plain: 'DocCTRL',
-    version: '0.10.0',
+    version: '0.11.0',
     color: '#fbbf24',
     grad: 'linear-gradient(135deg, #fde68a, #fbbf24 55%, #f97316)',
     tagline: 'Los documentos de la familia, siempre a mano.',
