@@ -170,7 +170,7 @@ const APPS = [
     section: 'dia',
     name: 'Mi <b>comunidad</b>',
     plain: 'Mi comunidad',
-    version: '0.28.0',
+    version: '0.28.1',
     color: '#0a84ff',
     grad: 'linear-gradient(135deg, #5ac8fa, #0a84ff 55%, #0040dd)',
     tagline: 'La app de tu comunidad de vecinos.',
