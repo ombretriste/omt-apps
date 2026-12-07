@@ -2,9 +2,9 @@
 
 *by OmT Finance*
 
-Versión **0.15.47** (no se muestra en la web: está en menú ⋯ → Información). Las correcciones y ajustes suben el último número (0.1.1); las novedades, el del medio (0.2.0).
+Versión **0.16.0** (no se muestra en la web: está en menú ⋯ → Información). Las correcciones y ajustes suben el último número (0.1.1); las novedades, el del medio (0.2.0).
 
-Web pública (PWA estática) que presenta todas las apps de OmT Finance y da acceso a cada una: UnderCTRL, PayCTRL, MarketCTRL, WattCTRL, DocCTRL, TaskCTRL, ChatCTRL, MeetCTRL, Up to 40%, StrikeCTRL, TextCTRL, SheetCTRL, SplitCTRL, CloudCTRL, TripCTRL, RandomIt y BingAPP.
+Web pública (PWA estática) que presenta todas las apps de OmT Finance y da acceso a cada una: UnderCTRL, PayCTRL, MarketCTRL, WattCTRL, DocCTRL, TaskCTRL, ChatCTRL, MeetCTRL, Mi comunidad, Up to 40%, StrikeCTRL, TextCTRL, SheetCTRL, SplitCTRL, CloudCTRL, TripCTRL, RandomIt y BingAPP.
 
 ## Estilo (desde la 0.14.0, como las apps desde UnderCTRL 2.0)
 

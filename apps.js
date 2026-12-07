@@ -3,7 +3,7 @@
 // Cada sección es un bloque deslizable; c1/c2 tiñen su fondo
 const SECTIONS = [
   { id: 'finanzas', title: 'Finanzas', text: 'Tu dinero, tus nóminas, tus inversiones y tu factura de la luz, al detalle.', c1: '#7c8cff', c2: '#34d399' },
-  { id: 'dia', title: 'Día a día', text: 'Tus documentos, tus tareas, tus chats y tus videollamadas, bajo control.', c1: '#fbbf24', c2: '#a3e635' },
+  { id: 'dia', title: 'Día a día', text: 'Tus documentos, tus tareas, tus chats, tus videollamadas y tu comunidad de vecinos, bajo control.', c1: '#fbbf24', c2: '#a3e635' },
   { id: 'trabajo', title: 'Trabajo', text: 'Tus días en remoto, lo que te cuesta la huelga, tus textos, tus hojas de cálculo, tus PDF y tu nube.', c1: '#5aa9ff', c2: '#fb923c' },
   { id: 'ocio', title: 'Ocio', text: 'Viajes, sorteos y planes con amigos: para disfrutar del tiempo libre.', c1: '#fb7185', c2: '#b57cff' },
 ];
@@ -164,6 +164,27 @@ const APPS = [
     ],
     tags: ['Vídeo', 'Cifrado'],
     url: 'https://meet-app-wine.vercel.app/',
+  },
+  {
+    id: 'comunidad',
+    section: 'dia',
+    name: 'Mi <b>comunidad</b>',
+    plain: 'Mi comunidad',
+    version: '0.28.0',
+    color: '#0a84ff',
+    grad: 'linear-gradient(135deg, #5ac8fa, #0a84ff 55%, #0040dd)',
+    tagline: 'La app de tu comunidad de vecinos.',
+    description: 'Tablón de anuncios, chats de vecinos, encuestas, archivo de documentos y contacto directo con la presidencia. Cada vivienda entra con su propio código, sin nombres ni datos personales.',
+    features: [
+      'Tablón de anuncios con archivos y anuncios fijados',
+      'Chats de vecinos y mensajes privados con la presidencia',
+      'Encuestas que se aprueban con la mayoría de las viviendas',
+      'Archivo con actas, presupuestos y documentos de la comunidad',
+      'Contactos del administrador de fincas, seguro y más',
+      'Actas, convocatorias y firmas desde la propia app',
+    ],
+    tags: ['Avisos', 'Sin datos personales'],
+    url: 'https://comunidad-app-ten.vercel.app/',
   },
   {
     id: 'upto40',
