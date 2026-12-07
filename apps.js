@@ -248,7 +248,7 @@ const APPS = [
     section: 'trabajo',
     name: 'Cloud<b>CTRL</b>',
     plain: 'CloudCTRL',
-    version: '0.5.0',
+    version: '0.5.1',
     color: '#f472b6',
     grad: 'linear-gradient(135deg, #fbcfe8, #f472b6 55%, #db2777)',
     tagline: 'Tu nube privada, cifrada en tu dispositivo.',
