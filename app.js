@@ -1,7 +1,7 @@
 /* =====================================================================
    OmT Apps — portal con todas las apps de OmT Finance (datos en apps.js)
    ===================================================================== */
-const APP_VERSION = '0.17.1';
+const APP_VERSION = '0.17.2';
 // Uso de la app en Vercel Analytics: es una sola página, así que cada función se cuenta como una
 // página virtual. Solo se envía el nombre de la función, nunca datos de la app.
 const track = (path) => { try { window.va?.('pageview', { path }); } catch (_) { /* sin analítica */ } };
@@ -196,8 +196,10 @@ function playIntro() {
   // Los pasos siguen el reloj de las animaciones (no setTimeout): si el navegador tarda en pintar
   // el primer fotograma o las pausa, los pasos esperan con ellas y nada salta de golpe al final.
   const words = [...$('intro-title').children];
-  const tWords = T_ROW + T_FLY - 300;
-  const tEnd = tWords + words.length * 130 + 500;
+  // Todo se mide desde `total` (cuando aterriza el último icono): con muchas apps el final
+  // llegaba antes y el último icono, aún volando, saltaba de golpe a su hueco.
+  const tWords = Math.max(T_ROW + T_FLY - 300, total - 650);
+  const tEnd = Math.max(tWords + words.length * 130 + 500, total + 150);
   const at = (ms, fn) => introEvents.push([ms, fn]);
   at(200, () => $('intro-by').classList.add('on'));
   // Las palabras se encadenan solas con animation-delay: aunque el navegador se atasque un
