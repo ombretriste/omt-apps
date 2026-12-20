@@ -364,9 +364,9 @@ const APPS = [
     section: 'ocio',
     name: 'Tube<b>CTRL</b>',
     plain: 'TubeCTRL',
-    version: '0.1.0',
-    color: '#ff3b4e',
-    grad: 'linear-gradient(135deg, #ffb3ba, #ff3b4e 55%, #b4152b)',
+    version: '0.2.0',
+    color: '#ff3b30',
+    grad: 'linear-gradient(135deg, #ff8a80, #ff3b30 55%, #b4121b)',
     tagline: 'YouTube ligero, hecho para iPads antiguos.',
     description: 'Un cliente alternativo de YouTube pensado para que un iPad de 2013 siga sirviendo: busca vídeos y canales, reprodúcelos con el reproductor oficial, sigue tus canales sin cuenta de Google y guarda favoritos e historial en tu dispositivo.',
     features: [
