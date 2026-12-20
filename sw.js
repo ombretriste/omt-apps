@@ -1,5 +1,5 @@
 // Cambia la versión al modificar archivos para que los móviles descarguen la nueva versión
-const CACHE = 'omtapps-v212';
+const CACHE = 'omtapps-v213';
 const ASSETS = [
   './',
   'index.html',
@@ -31,6 +31,7 @@ const ASSETS = [
   'icons/apps/splitctrl.svg',
   'icons/apps/randomit.svg',
   'icons/apps/bingapp.svg',
+  'icons/apps/tubectrl.svg',
 ];
 
 self.addEventListener('install', (event) => {

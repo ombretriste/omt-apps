@@ -5,7 +5,7 @@ const SECTIONS = [
   { id: 'finanzas', title: 'Finanzas', text: 'Tu dinero, tus nóminas, tus inversiones y tu factura de la luz, al detalle.', c1: '#7c8cff', c2: '#34d399' },
   { id: 'dia', title: 'Día a día', text: 'Tus documentos, tus tareas, tus chats, tus videollamadas y tu comunidad de vecinos, bajo control.', c1: '#fbbf24', c2: '#a3e635' },
   { id: 'trabajo', title: 'Trabajo', text: 'Tus días en remoto, lo que te cuesta la huelga, tus textos, tus hojas de cálculo, tus PDF y tu nube.', c1: '#5aa9ff', c2: '#fb923c' },
-  { id: 'ocio', title: 'Ocio', text: 'Viajes, sorteos y planes con amigos: para disfrutar del tiempo libre.', c1: '#fb7185', c2: '#b57cff' },
+  { id: 'ocio', title: 'Ocio', text: 'Viajes, sorteos, planes con amigos y vídeos: para disfrutar del tiempo libre.', c1: '#fb7185', c2: '#b57cff' },
 ];
 
 const APPS = [
@@ -358,5 +358,25 @@ const APPS = [
     ],
     tags: ['Avisos', 'Cifrado'],
     url: 'https://bingueros-app.vercel.app/',
+  },
+  {
+    id: 'tubectrl',
+    section: 'ocio',
+    name: 'Tube<b>CTRL</b>',
+    plain: 'TubeCTRL',
+    version: '0.1.0',
+    color: '#ff3b4e',
+    grad: 'linear-gradient(135deg, #ffb3ba, #ff3b4e 55%, #b4152b)',
+    tagline: 'YouTube ligero, hecho para iPads antiguos.',
+    description: 'Un cliente alternativo de YouTube pensado para que un iPad de 2013 siga sirviendo: busca vídeos y canales, reprodúcelos con el reproductor oficial, sigue tus canales sin cuenta de Google y guarda favoritos e historial en tu dispositivo.',
+    features: [
+      'Búsqueda de vídeos y canales',
+      'Suscripciones locales con novedades, sin cuenta de Google',
+      'Favoritos e historial en tu dispositivo',
+      'Modo solo audio con carátula grande',
+      'Funciona en Safari de iOS 12 (iPad Air 1, mini 2)',
+    ],
+    tags: ['iPad antiguo', 'Sin cuenta'],
+    url: 'https://tube-app-ombretriste.vercel.app/',
   },
 ];
