@@ -364,7 +364,7 @@ const APPS = [
     section: 'ocio',
     name: 'Tube<b>CTRL</b>',
     plain: 'TubeCTRL',
-    version: '0.2.0',
+    version: '0.3.0',
     color: '#ff3b30',
     grad: 'linear-gradient(135deg, #ff8a80, #ff3b30 55%, #b4121b)',
     tagline: 'YouTube ligero, hecho para iPads antiguos.',
@@ -372,7 +372,7 @@ const APPS = [
     features: [
       'Búsqueda de vídeos y canales',
       'Suscripciones locales con novedades, sin cuenta de Google',
-      'Favoritos e historial en tu dispositivo',
+      'Favoritos e historial, y la misma lista en tu iPhone y tu iPad con una clave de sincronización',
       'Modo solo audio con carátula grande',
       'Funciona en Safari de iOS 12 (iPad Air 1, mini 2)',
     ],
