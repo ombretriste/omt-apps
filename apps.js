@@ -288,7 +288,7 @@ const APPS = [
     section: 'trabajo',
     name: 'Pass<b>CTRL</b>',
     plain: 'PassCTRL',
-    version: '0.3.0',
+    version: '0.4.0',
     color: '#a3b3c9',
     grad: 'linear-gradient(135deg, #64748b, #8496b0 55%, #a3b3c9)',
     tagline: 'Tus claves, cifradas y a mano.',
