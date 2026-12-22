@@ -4,7 +4,7 @@
 const SECTIONS = [
   { id: 'finanzas', title: 'Finanzas', text: 'Tu dinero, tus nóminas, tus inversiones y tu factura de la luz, al detalle.', c1: '#7c8cff', c2: '#34d399' },
   { id: 'dia', title: 'Día a día', text: 'Tus documentos, tus tareas, tus chats, tus videollamadas y tu comunidad de vecinos, bajo control.', c1: '#fbbf24', c2: '#a3e635' },
-  { id: 'trabajo', title: 'Trabajo', text: 'Tus días en remoto, lo que te cuesta la huelga, tus textos, tus hojas de cálculo, tus PDF y tu nube.', c1: '#5aa9ff', c2: '#fb923c' },
+  { id: 'trabajo', title: 'Trabajo', text: 'Tus días en remoto, lo que te cuesta la huelga, tus textos, tus hojas de cálculo, tus PDF, tu nube y tus claves.', c1: '#5aa9ff', c2: '#fb923c' },
   { id: 'ocio', title: 'Ocio', text: 'Viajes, sorteos, planes con amigos y vídeos: para disfrutar del tiempo libre.', c1: '#fb7185', c2: '#b57cff' },
 ];
 
@@ -282,6 +282,25 @@ const APPS = [
     ],
     tags: ['Nube', 'Cifrado'],
     url: 'https://cloud-app-wheat.vercel.app/',
+  },
+  {
+    id: 'passctrl',
+    section: 'trabajo',
+    name: 'Pass<b>CTRL</b>',
+    plain: 'PassCTRL',
+    version: '0.1.1',
+    color: '#a3b3c9',
+    grad: 'linear-gradient(135deg, #64748b, #8496b0 55%, #a3b3c9)',
+    tagline: 'Las claves del trabajo, cifradas y a mano.',
+    description: 'Guarda el usuario y la contraseña de cada aplicación del trabajo y cópialos con un toque. Impórtalos desde tu Excel tantas veces como quieras: antes de guardar ves qué es nuevo, qué cambia y qué ya no está. Todo se cifra en tu dispositivo con tu clave maestra.',
+    features: [
+      'Buscador y copia de usuario y contraseña con un toque',
+      'Importación desde Excel con resumen antes de guardar',
+      'Cifrado de extremo a extremo, igual en todos tus dispositivos',
+      'Se bloquea sola si dejas de usarla',
+    ],
+    tags: ['Nube', 'Cifrado'],
+    url: 'https://pass-app-gray.vercel.app/',
   },
   {
     id: 'splitctrl',

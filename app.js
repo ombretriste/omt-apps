@@ -1,7 +1,7 @@
 /* =====================================================================
    OmT Apps — portal con todas las apps de OmT Finance (datos en apps.js)
    ===================================================================== */
-const APP_VERSION = '0.17.13';
+const APP_VERSION = '0.18.0';
 // Uso de la app en Vercel Analytics: es una sola página, así que cada función se cuenta como una
 // página virtual. Solo se envía el nombre de la función, nunca datos de la app.
 const track = (path) => { try { window.va?.('pageview', { path }); } catch (_) { /* sin analítica */ } };
@@ -104,7 +104,7 @@ function introIconSize() {
   const n = APPS.length;
   // con 18 apps los huecos se estrechan algo más entre 360 y 600 px para que la fila no se salga
   const gap = innerWidth < 360 ? 2 : innerWidth < 480 ? (n > 17 ? 4 : 6) : innerWidth < 600 && n > 17 ? 6 : 12;
-  const ii = Math.floor(Math.max(14, Math.min(64, (innerWidth - 32 - (n - 1) * gap) / n))); // 18 apps: 14 px a 320 px
+  const ii = Math.floor(Math.max(12, Math.min(64, (innerWidth - 32 - (n - 1) * gap) / n))); // 20 apps: 12 px a 320 px
   $('intro')?.style.setProperty('--ii', `${ii}px`);
   $('intro')?.style.setProperty('--row-gap', `${gap}px`);
   return ii;
