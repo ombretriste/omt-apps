@@ -33,7 +33,7 @@ const APPS = [
     section: 'finanzas',
     name: 'Pay<b>CTRL</b>',
     plain: 'PayCTRL',
-    version: '2.3.0',
+    version: '2.4.0',
     color: '#34d399',
     grad: 'linear-gradient(135deg, #0891b2, #10b981 55%, #65a30d)',
     tagline: 'Todas tus nóminas, leídas solas.',
