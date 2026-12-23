@@ -2,7 +2,7 @@
 // url vacía = se muestra como «Próximamente».
 // Cada sección es un bloque deslizable; c1/c2 tiñen su fondo
 const SECTIONS = [
-  { id: 'finanzas', title: 'Finanzas', text: 'Tu dinero, tus nóminas, tus inversiones y tus facturas, al detalle.', c1: '#7c8cff', c2: '#34d399' },
+  { id: 'finanzas', title: 'Finanzas', text: 'Tu dinero, tus nóminas, tus inversiones, tus facturas y tus préstamos, al detalle.', c1: '#7c8cff', c2: '#34d399' },
   { id: 'dia', title: 'Día a día', text: 'Tus documentos, tus tareas, tus chats, tus videollamadas y tu comunidad de vecinos, bajo control.', c1: '#fbbf24', c2: '#a3e635' },
   { id: 'trabajo', title: 'Trabajo', text: 'Tus días en remoto, lo que te cuesta la huelga, tus textos, tus hojas de cálculo, tus PDF, tu nube y tus claves.', c1: '#5aa9ff', c2: '#fb923c' },
   { id: 'ocio', title: 'Ocio', text: 'Viajes, sorteos, planes con amigos y vídeos: para disfrutar del tiempo libre.', c1: '#fb7185', c2: '#b57cff' },
@@ -84,6 +84,26 @@ const APPS = [
     ],
     tags: ['Nube', 'PDF'],
     url: 'https://facturas-luz.vercel.app/',
+  },
+  {
+    id: 'simulactrl',
+    section: 'finanzas',
+    name: 'Simula<b>CTRL</b>',
+    plain: 'SimulaCTRL',
+    version: '0.5.1',
+    color: '#2dd4bf',
+    grad: 'linear-gradient(135deg, #0f766e, #14b8a6 55%, #d6b98c)',
+    tagline: 'Cuándo y cuánto amortizar de tu préstamo.',
+    description: 'Simula la amortización anticipada de tu hipoteca o préstamo: cuánto ahorras, si te conviene bajar cuota o plazo y qué parte recuperas con la deducción por vivienda. Compara escenarios con distintas previsiones del euríbor. Los datos se quedan en tu dispositivo.',
+    features: [
+      'Préstamos a tipo fijo, variable o mixto, con comisiones y seguros',
+      'Plan recomendado por años y escenarios propios',
+      'Deducción por vivienda según comunidad o territorio foral',
+      'Previsiones del euríbor con la curva del BCE',
+      'Carga tus préstamos y tu ahorro desde UnderCTRL',
+    ],
+    tags: ['UnderCTRL', 'Préstamos'],
+    url: 'https://simular-app.vercel.app/',
   },
   {
     id: 'docctrl',

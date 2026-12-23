@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#134e4a"/><stop offset=".55" stop-color="#0d9488"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#sh)"/>
+  <!-- Casa blanca con el capital bajando en escalones (mismas coordenadas que logoSVG, en una rejilla de 120) -->
+  <g transform="scale(4.2667)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.5">
+    <path d="M22 56L60 24l38 32M32 48v42a6 6 0 0 0 6 6h44a6 6 0 0 0 6-6V48"/><path d="M42 56h11v11h11v11h11" stroke-width="5.5"/><path d="M71 71l7 7-7 7" stroke-width="5.5"/>
+  </g>
+</svg>
