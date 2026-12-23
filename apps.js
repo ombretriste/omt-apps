@@ -71,7 +71,7 @@ const APPS = [
     section: 'finanzas',
     name: 'Bill<b>CTRL</b>',
     plain: 'BillCTRL',
-    version: '1.0.1',
+    version: '1.0.2',
     color: '#f97362',
     grad: 'linear-gradient(135deg, #f59e0b, #ef5b6b 48%, #4f46e5)',
     tagline: 'La luz, el teléfono e internet, al detalle.',
